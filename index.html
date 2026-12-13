@@ -5,16 +5,18 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="title" content="Училищен Инвентар">
     <meta name="description" content="Система за инвентаризация на училищни активи с Firebase. Включва защитен вход, йерархично въвеждане, графики, експорт и QR код.">
-    <meta name="link" content="https://azeynev.github.io/school-inventory/">
     <title>Училищен Инвентар - Система</title>
     <style>
-        body { font-family: 'Segoe UI', sans-serif; background: #f4f6f9; color: #333; text-align: center; padding: 50px 20px; }
+        body { font-family: 'Segoe UI', sans-serif; background: #f4f6f9; color: #333; text-align: center; padding: 50px 20px; margin: 0; }
         .card { max-width: 600px; margin: 0 auto; background: white; padding: 40px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); }
         h1 { color: #1e3a8a; margin-bottom: 20px; }
         p { font-size: 1.1rem; line-height: 1.6; color: #555; margin-bottom: 30px; }
         .badge { background: #10b981; color: white; padding: 5px 15px; border-radius: 20px; font-weight: bold; font-size: 0.9rem; display: inline-block; margin-bottom: 20px; }
+        .actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
         .btn { background: #2563eb; color: white; text-decoration: none; padding: 12px 24px; border-radius: 8px; font-weight: bold; font-size: 1rem; display: inline-block; transition: 0.3s; }
         .btn:hover { background: #1d4ed8; }
+        .btn-gh { background: #111827; }
+        .btn-gh:hover { background: #374151; }
         .note { font-size: 0.9rem; color: #888; margin-top: 30px; font-style: italic; }
     </style>
 </head>
@@ -28,10 +30,12 @@
         </p>
         <p style="font-weight: bold; color: #1e3a8a;">Технологии: HTML, CSS, JS, Firebase, Chart.js, Netlify</p>
         
-        <a href="https://azeynev.github.io/school-inventory/" target="_blank" class="btn">🔗 Виж проекта на живо</a>
+        <div class="actions">
+            <a href="https://github.com/azeynev/school-inventory" target="_blank" rel="noopener noreferrer" class="btn btn-gh">💻 Виж в GitHub</a>
+        </div>
         
         <p class="note">
-            * Поради защита на училищните данни и GDPR, реалната база данни не е публично достъпна. Демонстрация се предоставя при поискване.
+            Поради защита на училищните данни и GDPR, реалната база данни не е публично достъпна. Демонстрация се предоставя при поискване.
         </p>
     </div>
 </body>
